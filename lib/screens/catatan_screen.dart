@@ -12,7 +12,7 @@ class CatatanScreen extends StatefulWidget {
 
 class _CatatanScreenState extends State<CatatanScreen>
     with SingleTickerProviderStateMixin {
-  static const String _appBarTitle = 'Kelompok 1 IF-A – PANEN';
+  static const String _appBarTitle = 'PANEN';
 
   late final TabController _tabController;
   final TextEditingController _judulController = TextEditingController();
